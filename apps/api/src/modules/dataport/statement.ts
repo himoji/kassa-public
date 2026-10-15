@@ -85,7 +85,7 @@ export function statementFacts(text: string): StatementFacts {
   const [topSymbol, topVotes] = [...symbolVotes].sort((a, b) => b[1] - a[1])[0] ?? ["", 0];
   const accountCurrency = labelled[0] ?? (caption && isKnownCurrency(caption) ? caption : null) ?? (topVotes >= 3 ? topSymbol : null);
 
-  // Masked card numbers: 400000******1234, **** 4821, *8421, "ending in 1234". The last 4 digits only.
+  // Masked card numbers: 400000******7710, **** 4821, *4821, "ending in 1234". The last 4 digits only.
   const masked =
     /\b\d{4,6}[*xX•]{4,}(\d{4})\b/.exec(head)?.[1] ??
     /(?:карт[аы]|карточки|card|карта\s*нөмірі)[^\n\d*]{0,30}[*xX•]{1,}\s?(\d{4})\b/iu.exec(head)?.[1] ??
@@ -103,7 +103,7 @@ export function statementFacts(text: string): StatementFacts {
   return { accountCurrency, cardLast4: masked, holderNames: [...holderNames].filter((n) => n.split(/\s+/).length >= 2 || n.length >= 4), bank };
 }
 
-/** Lower-case Latin letters of a name token ("Қайратұлы" → "qairatuly"), for matching across scripts. */
+/** Lower-case Latin letters of a name token ("Нұрланқызы" → "nurlanqyzy"), for matching across scripts. */
 export function latinToken(s: string): string {
   return transliterate(s.normalize("NFKC")).toLowerCase().replace(/[^a-z]/g, "");
 }
