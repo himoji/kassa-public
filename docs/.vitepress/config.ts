@@ -27,14 +27,6 @@ export default withMermaid(
       { text: "Security", link: "/security/self-assessment" },
       { text: "Reference", link: "/reference/commands" },
       { text: "Evidence", link: "/evidence/" },
-      {
-        text: "Live",
-        items: [
-          { text: "Judge build", link: "https://kassa-judge.vercel.app/" },
-          { text: "Public demo", link: "https://kassa-sand.vercel.app/" },
-          { text: "Evidence room", link: "https://kassa-sand.vercel.app/showcase" },
-        ],
-      },
     ],
     sidebar: [
       {

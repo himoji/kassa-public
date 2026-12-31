@@ -13,9 +13,6 @@ hero:
       text: Quickstart
       link: /guide/quickstart
     - theme: alt
-      text: Try the judge build
-      link: https://kassa-judge.vercel.app/
-    - theme: alt
       text: Examples
       link: /examples/
 

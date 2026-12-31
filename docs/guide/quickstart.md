@@ -2,6 +2,8 @@
 
 ## Use a hosted build
 
+> The hosted builds (`kassa-judge.vercel.app`, `kassa-sand.vercel.app`) are offline. [Run it locally](#run-it-locally) instead.
+
 | Build | URL | Notes |
 | --- | --- | --- |
 | Judge build | https://kassa-judge.vercel.app/ | No passkey device needed. Pick a persona or "Start fresh"; each sign-in gets its own onboarded copy |

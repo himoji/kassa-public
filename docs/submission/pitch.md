@@ -1,6 +1,6 @@
 # Pitch (10 minutes)
 
-Spoken script for the deck ([PDF](https://github.com/himoji/kassa-public/blob/main/docs/submission/kassa-deck.pdf), [online version](https://github.com/himoji/kassa-public/blob/main/docs/submission/kassa-deck.pdf)), one row per slide. Limit 10 minutes; the script runs about 9:20 (about 1,100 words plus a 60-second video cut). No live clicks. Slide 7 plays a cut of the [demo video](./demo-script.md).
+Spoken script for the deck ([PDF](https://github.com/himoji/kassa-public/blob/main/docs/submission/kassa-deck.pdf)), one row per slide. Limit 10 minutes; the script runs about 9:20 (about 1,100 words plus a 60-second video cut). No live clicks. Slide 7 plays a cut of the [demo video](./demo-script.md).
 
 - Pitch line: "Kassa's agent pays your bills across borders on its own, inside the limits you signed."
 - Safety line: "The agent can prepare anything, but only your signature, now or in a mandate signed earlier, can move your money."

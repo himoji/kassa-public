@@ -2,6 +2,8 @@
 
 Five checks of the Topic C story (an international student's tuition, rent, a scam and a credit record) on the live judge build, then the evidence. Every check needs only a browser. The judge build gives each sign-in a private, already onboarded copy of Dana and signs approvals with a server test key, so no passkey device is needed. It is a sandbox: no real money moves.
 
+> The hosted builds (`kassa-judge.vercel.app`, `kassa-sand.vercel.app`) are offline. Use a [local copy](../guide/quickstart.md#run-it-locally) for these checks.
+
 ## 1. Sign in as Dana
 
 Open the [judge build](https://kassa-judge.vercel.app/) and choose **Try the demo (simulated)** with the persona **Dana**. Dana studies in Budapest; her money comes from home in KZT and USD, and her bills are in EUR and HUF. Her copy already has her signed rules: a rent mandate for the verified landlord and a small automatic-payment limit.

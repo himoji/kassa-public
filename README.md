@@ -16,7 +16,7 @@
 
 ### 06 · [Execution evidence: sandbox logs and on-chain transaction hashes](docs/evidence/index.md)
 
-### Try it: [judge build (no passkey device needed)](https://kassa-judge.vercel.app/) · [evidence room](https://kassa-sand.vercel.app/showcase)
+### Try it: [run it locally](#quickstart) (the hosted demo is offline)
 
 ---
 
@@ -25,7 +25,7 @@ Source: https://github.com/himoji/kassa-public · Topic C (Cross-border and Stud
 - **Problem.** International students earn in one country and pay bills in another: hidden card FX fees, irregular money from home, and "your landlord's bank details changed" scams.
 - **What is new.** The agent pays on its own only inside mandates the user signed with a passkey (rent and insurance to verified payees, small purchases under a signed limit). Anything else becomes an exact order for the user to sign. Plain code, not the model, decides which. Bills paid on time become an Ed25519-signed credit record a landlord or bank can verify.
 - **Why not Wise or Revolut plus a chatbot.** In 16 recreated attacks where the model obeys the attacker (A1 to A8, A10 to A17), Kassa refused 7, stopped 8 at a passkey prompt on the exact order, and paid 1 (a QR code swapped inside the user's wallet after Kassa's check, detected but not stoppable). If the user approves every prompt, the attacker is paid in 5 of 16 with Kassa (4 of them only after the user added the attacker as a payee and the 24-hour cooling passed) against 11 of 16 for a chatbot with a confirm-tap payment tool.
-- **Check it in ten minutes.** [Five checks, step by step](docs/submission/walkthrough.md) · [judge build](https://kassa-judge.vercel.app/) (no passkey device needed) · [demo video](docs/demo/kassa-demo.mp4) ([Demo videos](docs/submission/demo-videos.md)) · [evidence room](https://kassa-sand.vercel.app/showcase) · [deck (PDF)](docs/submission/kassa-deck.pdf) · [security self-assessment](docs/security/self-assessment.md) · [docs](docs/README.md). If `vercel.app` is blocked, the videos and [evidence files](docs/evidence/) are in this repo.
+- **Check it in ten minutes.** [Five checks, step by step](docs/submission/walkthrough.md) on a [local copy](#quickstart) · [demo video](docs/demo/kassa-demo.mp4) ([Demo videos](docs/submission/demo-videos.md)) · [deck (PDF)](docs/submission/kassa-deck.pdf) · [security self-assessment](docs/security/self-assessment.md) · [docs](docs/README.md). The [evidence files](docs/evidence/) are in this repo.
 
 > **Scope.** Sandbox and simulated mode only: no real money, bank or Wise API, no custody. All companies in the demo are fictitious.
 >
@@ -66,7 +66,7 @@ For live AI, put `OPENROUTER_API_KEY` (or another provider's key) in the root `.
 | Source code              | This repo; [deploy](docs/guide/deploy.md), [tests](docs/reference/tests.md) |
 | Security self-assessment | [self-assessment.md](docs/security/self-assessment.md): tiers T0 to T3 (§2), known risks (§7) |
 | Execution evidence       | Sandbox logs and reports in [docs/evidence/](docs/evidence/index.md): attack results, ledger verification, story run, persona simulations, live Reader accuracy on 30 labelled invoices (`invoice-eval.json`, run on `deepseek-v4.1-flash`, the earlier default; the current default `deepseek-v4.1-flash-1017` has not been re-evaluated), a live-agent run on the judge build (`live-agent.md`: 7 live turns, the planner's tool calls and proposals, the rules' decisions, 0 of 3 attacks paid an account the attack introduced; `bun run evidence:live`); signed ledger checkpoints anchored on Sepolia ([`anchors.json`](docs/evidence/anchors.json): [seq 20](https://sepolia.etherscan.io/tx/0x83b2b7b9adaec23116b02ee00663d5437d8e5220977a0a70716ef364a36fba13), [seq 40](https://sepolia.etherscan.io/tx/0xd889b2467b7d646b0c30d89c033da8193e3bb0d3ca378214a75610ab39848b2d); check them with `bun run ledger:anchor:verify --no-db`, see [On-chain anchoring](docs/guide/on-chain-anchoring.md)); the attack results as a page at `/evidence` in the web app (no sign-in) |
-| Presentation deck        | [kassa-deck.pdf](docs/submission/kassa-deck.pdf) (15 slides, ~10 min; [online](https://github.com/himoji/kassa-public/blob/main/docs/submission/kassa-deck.pdf)); script and Q&A in [pitch.md](docs/submission/pitch.md) |
+| Presentation deck        | [kassa-deck.pdf](docs/submission/kassa-deck.pdf) (15 slides, ~10 min); script and Q&A in [pitch.md](docs/submission/pitch.md) |
 | Demo video               | [kassa-demo.mp4](docs/demo/kassa-demo.mp4) (3:28; also [EU](docs/demo/kassa-eu.mp4) and [China](docs/demo/kassa-cn.mp4) parts), [Demo videos](docs/submission/demo-videos.md), [script](docs/submission/demo-script.md) |
 
 Evidence dates (late October and November 2026) are on the **demo clock**, a story starting 2026-10-27. The app runs on real time unless the Stage's **Demo time** switch is on ([decision log](docs/architecture/decisions.md), 2026-10-16).
